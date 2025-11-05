@@ -1,0 +1,8 @@
+// Clase Main
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Bienvenido al Sistema de Formas Geométricas");
+        Menu menu = new Menu();
+        menu.ejecutar();
+    }
+}
